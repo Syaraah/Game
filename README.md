@@ -14,12 +14,12 @@ A simple CLI-based number guessing game built with Python.
 - High score tracking
 
 ## Requirements
-- Python 3.x
+- Python 3.13.5
 
 ## How to Run
 1. Clone the repository:
 ```bash
-git clone https://github.com/username/number-guessing-game.git
+git clone https://github.com/Syaraah/number-guessing-game.git
 ```
 
 2. Navigate to the project folder:
